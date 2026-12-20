@@ -1,6 +1,6 @@
 // Retrato · caché en el teléfono: modelos, motor de visión, tutorial y archivos con huella quedan guardados.
 // La página (index.html) siempre se pide primero a la red para recibir actualizaciones.
-const V = 'retrato-v4';
+const V = 'retrato-v5';
 const HEAVY = /\/(models|wasm|fa|tutorial|demo|assets|voz)\//;
 self.addEventListener('install', () => self.skipWaiting());
 self.addEventListener('activate', (e) => e.waitUntil((async () => {
